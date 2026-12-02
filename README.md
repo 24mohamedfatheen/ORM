@@ -60,7 +60,7 @@ class Restaurant(models.Model):
 
 
 ## OUTPUT
-![alt text](Screenshot%202026-11-30%20135845-1.png)
+![Django Admin Output](Screenshot%202026-11-30%20135845-1.png)
 
 
 ## RESULT
