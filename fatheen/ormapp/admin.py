@@ -1,6 +1,7 @@
 from django.contrib import admin
-from .models import Employee
+from .models import Restaurant
 
-@admin.register(Employee)
-class EmployeeAdmin(admin.ModelAdmin):
-    list_display = ('emp_id', 'name', 'email', 'department', 'salary')
+
+@admin.register(Restaurant)
+class RestaurantAdmin(admin.ModelAdmin):
+    list_display = ("restaurant_id", "name", "cuisine", "location", "rating")

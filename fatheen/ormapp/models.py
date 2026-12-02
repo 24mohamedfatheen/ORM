@@ -1,11 +1,12 @@
 from django.db import models
 
-class Employee(models.Model):
-    emp_id = models.CharField(max_length=20, unique=True)
+
+class Restaurant(models.Model):
+    restaurant_id = models.IntegerField()
     name = models.CharField(max_length=100)
-    email = models.EmailField()
-    department = models.CharField(max_length=100)
-    salary = models.IntegerField()
+    cuisine = models.CharField(max_length=100)
+    location = models.CharField(max_length=100)
+    rating = models.FloatField()
 
     def __str__(self):
-        return f"{self.emp_id} - {self.name}"
+        return self.name

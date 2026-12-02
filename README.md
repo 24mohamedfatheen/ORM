@@ -2,7 +2,7 @@
 ## Date: 30/11/26
 
 ## AIM
-To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
+To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM). 
 
 ## DESIGN STEPS
 
@@ -35,31 +35,33 @@ Execute Django admin using localhost and create details for 10 entries
 admin.py 
 
 from django.contrib import admin
-from .models import Employee
+from .models import Restaurant
 
-@admin.register(Employee)
-class EmployeeAdmin(admin.ModelAdmin):
-    list_display = ('emp_id', 'name', 'email', 'department', 'salary')
+
+@admin.register(Restaurant)
+class RestaurantAdmin(admin.ModelAdmin):
+    list_display = ("restaurant_id", "name", "cuisine", "location", "rating")
 
 
 models.py
 from django.db import models
 
-class Employee(models.Model):
-    emp_id = models.CharField(max_length=20, unique=True)
+
+class Restaurant(models.Model):
+    restaurant_id = models.IntegerField()
     name = models.CharField(max_length=100)
-    email = models.EmailField()
-    department = models.CharField(max_length=100)
-    salary = models.IntegerField()
+    cuisine = models.CharField(max_length=100)
+    location = models.CharField(max_length=100)
+    rating = models.FloatField()
 
     def __str__(self):
-        return f"{self.emp_id} - {self.name}"
+        return self.name
 ```
 
 
 ## OUTPUT
-![alt text](<Screenshot 2026-11-30 135845-1.png>)
+![alt text](Screenshot%202026-11-30%20135845-1.png)
 
 
 ## RESULT
-Thus the program for creating vehicle service Database using ORM hss been executed successfully.
+Thus the program for online food delivery platform using ORM hss been executed successfully.
