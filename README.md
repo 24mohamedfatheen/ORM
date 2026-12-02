@@ -60,7 +60,7 @@ class Restaurant(models.Model):
 
 
 ## OUTPUT
-![alt text](Screenshot%202026-11-30%20135845-1.png)
+![alt text](output.png)
 
 
 ## RESULT
